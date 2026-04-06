@@ -1,0 +1,545 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #e85d5d;
+  --primary-dark: #d14a4a;
+  --foreground: #2d3748;
+  --background: #ffffff;
+  --muted: #f5f6f8;
+  --muted-foreground: #6b7280;
+  --border: #e5e7eb;
+  --star: #f5b731;
+  --radius: 0.75rem;
+  --shadow: 0 4px 20px -4px rgba(45,55,72,0.08);
+  --shadow-hover: 0 8px 30px -4px rgba(45,55,72,0.12);
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: var(--foreground);
+  background: var(--background);
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Poppins', sans-serif;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ===== HEADER ===== */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+  background: var(--background);
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+
+.header-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.header-logo .icon-box {
+  background: var(--primary);
+  border-radius: 8px;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header-logo .icon-box svg {
+  width: 20px;
+  height: 20px;
+  color: #fff;
+}
+
+.header-logo .brand {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 1.125rem;
+  color: var(--foreground);
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.header-nav a {
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--foreground);
+  transition: color 0.2s;
+}
+
+.header-nav a:hover {
+  color: var(--primary);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 0.875rem;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: #fff;
+  padding: 8px 20px;
+  border-radius: 9999px;
+}
+
+.btn-primary:hover {
+  background: var(--primary-dark);
+}
+
+.btn-full {
+  width: 100%;
+  height: 44px;
+  border-radius: 8px;
+  background: var(--foreground);
+  color: #fff;
+}
+
+.btn-full:hover {
+  background: #1a202c;
+}
+
+/* ===== HERO ===== */
+.hero {
+  margin: 16px 16px 0;
+  border-radius: 16px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #e85d5d, #d14a4a);
+}
+
+.hero-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 32px;
+  gap: 32px;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.hero-text h1 {
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.25;
+  margin-bottom: 24px;
+}
+
+.hero-form {
+  max-width: 360px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.hero-form label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: rgba(255,255,255,0.8);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.hero-form input {
+  width: 100%;
+  margin-top: 4px;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  background: rgba(255,255,255,0.95);
+  font-family: 'Inter', sans-serif;
+  font-size: 0.875rem;
+  color: var(--foreground);
+  outline: none;
+}
+
+.hero-form input::placeholder {
+  color: var(--muted-foreground);
+}
+
+.hero-images {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.hero-images img {
+  filter: drop-shadow(0 10px 25px rgba(0,0,0,0.25));
+}
+
+.hero-images .delivery-img {
+  display: none;
+}
+
+/* ===== HOW IT WORKS ===== */
+.how-it-works {
+  padding: 64px 16px;
+  background: var(--muted);
+  text-align: center;
+}
+
+.how-it-works h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.how-it-works .subtitle {
+  color: var(--primary);
+  font-weight: 500;
+  margin-bottom: 40px;
+}
+
+.steps {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  align-items: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.step-card {
+  background: var(--background);
+  border-radius: 16px;
+  padding: 24px;
+  text-align: center;
+  box-shadow: var(--shadow);
+  width: 256px;
+  transition: box-shadow 0.2s;
+}
+
+.step-card:hover {
+  box-shadow: var(--shadow-hover);
+}
+
+.step-card img {
+  width: 100%;
+  height: 350px;
+  object-fit: contain;
+  margin: 0 auto 16px;
+}
+
+.step-card h3 {
+  font-weight: 600;
+  color: var(--foreground);
+}
+
+/* ===== TESTIMONIALS ===== */
+.testimonials {
+  padding: 64px 16px;
+}
+
+.testimonials h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.testimonial-card {
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  box-shadow: var(--shadow);
+}
+
+.testimonial-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(232,93,93,0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.testimonial-avatar span {
+  color: var(--primary);
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 1.125rem;
+}
+
+.testimonial-card .name {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.stars {
+  display: flex;
+  gap: 2px;
+  margin: 2px 0 4px;
+}
+
+.stars svg {
+  width: 16px;
+  height: 16px;
+}
+
+.stars svg.filled {
+  fill: var(--star);
+  color: var(--star);
+}
+
+.stars svg.empty {
+  fill: none;
+  color: #d1d5db;
+}
+
+.testimonial-card .text {
+  font-size: 0.75rem;
+  color: var(--muted-foreground);
+  line-height: 1.6;
+  margin-top: 4px;
+}
+
+/* ===== FAVORITE RESTAURANTS ===== */
+.fav-restaurants {
+  padding: 64px 16px;
+  background: var(--muted);
+}
+
+.fav-restaurants h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.restaurants-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.restaurant-card {
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  transition: box-shadow 0.2s;
+}
+
+.restaurant-card:hover {
+  box-shadow: var(--shadow-hover);
+}
+
+.restaurant-card img {
+  width: 64px;
+  height: 64px;
+  border-radius: 12px;
+  flex-shrink: 0;
+  object-fit: cover;
+}
+
+.restaurant-card h3 {
+  font-weight: 600;
+  color: var(--primary);
+  font-size: 0.875rem;
+}
+
+.restaurant-card .desc {
+  font-size: 0.75rem;
+  color: var(--muted-foreground);
+  margin-top: 4px;
+  line-height: 1.6;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.restaurant-card .stars {
+  margin-bottom: 4px;
+}
+
+.restaurant-card .stars svg {
+  width: 14px;
+  height: 14px;
+}
+
+/* ===== EARN MONEY ===== */
+.earn-money {
+  padding: 64px 16px;
+}
+
+.earn-money h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.earn-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.earn-inner img {
+  width: 320px;
+  border-radius: 16px;
+  object-fit: cover;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+.earn-inner p {
+  color: var(--muted-foreground);
+  line-height: 1.7;
+  margin-bottom: 8px;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  background: var(--foreground);
+  color: #fff;
+}
+
+.footer-grid {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 48px 24px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+}
+
+.footer h4 {
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.footer p, .footer a {
+  font-size: 0.875rem;
+  color: rgba(255,255,255,0.7);
+  line-height: 1.7;
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer ul li {
+  margin-bottom: 6px;
+}
+
+.footer a {
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer a:hover {
+  color: #fff;
+}
+
+.footer-bottom {
+  background: var(--primary);
+  text-align: center;
+  padding: 12px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (min-width: 640px) {
+  .testimonials-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .restaurants-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 768px) {
+  .hero {
+    margin: 16px 32px 0;
+  }
+  .hero-inner {
+    flex-direction: row;
+    padding: 56px 32px;
+  }
+  .hero-text h1 {
+    font-size: 2.25rem;
+  }
+  .hero-images .delivery-img {
+    display: block;
+  }
+  .steps {
+    flex-direction: row;
+    justify-content: center;
+  }
+  .how-it-works h2,
+  .testimonials h2,
+  .fav-restaurants h2,
+  .earn-money h2 {
+    font-size: 1.875rem;
+  }
+  .earn-inner {
+    flex-direction: row;
+  }
+  .footer-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .testimonials-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
